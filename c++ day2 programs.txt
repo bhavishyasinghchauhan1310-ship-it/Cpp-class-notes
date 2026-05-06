@@ -1,0 +1,161 @@
+q1. write a cpp program that takes a person A as a input  from the user if the age is 18 or older then print eligible to vote.
+
+Code:
+#include<iostream>
+
+using namespace std;
+
+int main()
+{
+    int age;
+ cout<<"Enter your a age: ";
+ cin>>age;
+ 
+ if(age>=18){
+     cout<<"Eligible to vote.";
+ }else{
+     cout<<"Not Eligible to vote.";
+ }
+    return 0;
+}
+
+
+q2. write a cpp prog. that takes input as an integer of a persons age. Based on the input determine and display the messages using conditional statements 
+1. If the person is more than 80 and less than 100 (eligible to vote)
+2. IF person is more than 100  eligible to vote and century category
+3. 18 to 79 eligible o vote
+4. 0 to 17 not eligible to vote.
+
+Code:
+// Online C++ Compiler - Build, Compile and Run your C++ programs online in your favorite browser
+
+#include<iostream>
+
+using namespace std;
+
+int main()
+{
+int age;
+cout<<"Enter your fkin age: ";
+cin>>age;
+
+if(age>80&&age<100){
+    cout<<"Senior Citizen and Eligible to vote.";
+}else if(age>100){
+    cout<<"Eligible to vote and century.";
+}else if(age>18&&age<80){
+    cout<<"Eligible to vote.";
+}else if(age==0 && age<18){
+    cout<<"Child not eligile to vote.";
+}else{
+    cout<<"Invalid age.";
+}
+    return 0;
+}
+
+q3. write a cpp program that takes two integer as a input from the user and find the maximum of them using ternary conditional operator.
+
+using namespace std;
+
+int main()
+{
+int a;
+int b;
+
+cout<<"Enter the first number.";
+cin>>a;
+cout<<"Enter the second number.";
+cin>>b;
+string result;
+
+result=(a>b)? "A is greater" : "B is greater"; //ternary oper
+cout<<result;
+
+    return 0;
+}
+
+q4. Write a cpp program that takes an integer n as a input then print all number 1 to n. But skip any number that is multiple of 4 using continue statement.
+
+#include<iostream>
+
+using namespace std;
+
+int main()
+{
+int n;
+cout<<"Enter the number n: ";
+cin>>n;
+
+for(int i=1; i<=n; i++){
+    if(i%4!=0){
+        continue;
+    }
+    cout<<i<<endl;
+}
+
+    return 0;
+} 
+
+q5. WAP that takes a students percentage between 0to 100 as inout from the user calculate their grades..based on following criteria
+
+i) 90 and above -> A
+ii) 80 and 89 -> B
+iii) 70 to 79 -> C
+iv) 0 to 69 ->D
+v) below 60 ->F
+
+code:#include<iostream>
+using namespace std;
+int main(){
+   int p;
+   cout<<"Enter your percentage:";
+   cin>>p;
+   
+   if(p>=60){
+       if(p>=70){
+           if(p>=80){
+               if(p>=90){
+                   cout<<"A";
+               }else{
+                   cout<<"B";
+               }
+           }else{
+               cout<<"C";
+           }
+       }else{
+           cout<<"D";
+       }
+   }else{
+       cout<<"F";
+   }
+
+    
+    return 0;
+}
+
+
+WAP in cpp that takes year as a input and check if it is a leap year or not
+
+#include<iostream>
+using namespace std;
+int main(){
+int year;
+cout<<"Enter the year to be checked: ";
+cin>>year;
+
+if(year%400 == 0||(year%4==0 && year%100!=0)){
+    cout<<"The year is a leap year.";
+}else{
+    cout<<"The year is not a leap year.";
+}
+
+    
+    return 0;
+}
+WAP in cpp that takes single character alphabet as a input from the user you have to determine weather it is vowel o consonant.
+
+WAP  in cpp that create a basic customer support system the program should take an integer input from the user representing their choice and display corresponding message using switch statement.
+
+Press 1 for 
+Press 2 for Biling
+Press 3 f
